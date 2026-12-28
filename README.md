@@ -1,4 +1,8 @@
-# Bibel Læseplanen
+# Bibellæseplanen
+
+Denne bibellæseplan hjælper dig med at læse hele Bibelen i dit eget tempo. Du kan hente læseplanen som PDF, printe den og krydse kapitlerne af, efterhånden som du læser dem.
+
+**[Download bibellæseplanen (PDF)](https://github.com/jonazzen/bibelen/blob/main/bibellaeseplanen.pdf)**
 
 ## Hvor mange kapitler bør jeg læse om dagen?
 
